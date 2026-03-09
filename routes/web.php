@@ -13,4 +13,3 @@ Route::get('/', [PostController::class, 'index']);
 Route::get('/posts', [PostController::class, 'index']);
 
 
-
